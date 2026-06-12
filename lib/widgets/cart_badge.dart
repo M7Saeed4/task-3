@@ -3,14 +3,13 @@ import 'package:provider/provider.dart';
 import '../providers/cart_provider.dart';
 import '../screens/cart_screen.dart';
 
-// CartBadge widget — uses Consumer to listen ONLY to cart item count
-// This keeps rebuilds minimal and localized
+
 class CartBadge extends StatelessWidget {
   const CartBadge({super.key});
 
   @override
   Widget build(BuildContext context) {
-    // Consumer rebuilds only this small widget when cart changes
+    
     return Consumer<CartProvider>(
       builder: (context, cart, child) {
         return Stack(
@@ -25,7 +24,7 @@ class CartBadge extends StatelessWidget {
                 );
               },
             ),
-            // Show badge only when cart has items
+            
             if (cart.itemCount > 0)
               Positioned(
                 right: 6,

@@ -15,7 +15,7 @@ class ProductDetailsScreen extends StatelessWidget {
       backgroundColor: const Color(0xFFF5F5F7),
       body: CustomScrollView(
         slivers: [
-          // Expandable image app bar
+         
           SliverAppBar(
             expandedHeight: 300,
             pinned: true,
@@ -119,7 +119,7 @@ class ProductDetailsScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 28),
 
-                  // Add to Cart button — Consumer listens to CartProvider
+                 
                   Consumer<CartProvider>(
                     builder: (context, cart, child) {
                       final inCart = cart.isInCart(product);
@@ -169,7 +169,7 @@ class ProductDetailsScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 12),
 
-                  // Add to Favorites button — Consumer listens to FavoritesProvider
+                 
                   Consumer<FavoritesProvider>(
                     builder: (context, favorites, child) {
                       final isFav = favorites.isFavorite(product);

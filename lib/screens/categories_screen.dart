@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import '../models/mock_data.dart';
 import 'category_products_screen.dart';
 
-// Map of category icons for visual display
+
 const Map<String, IconData> categoryIcons = {
   'Electronics': Icons.devices,
   'Clothing': Icons.checkroom,

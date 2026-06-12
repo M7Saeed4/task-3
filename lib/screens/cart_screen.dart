@@ -26,7 +26,7 @@ class CartScreen extends StatelessWidget {
           child: Container(color: Colors.grey.shade200, height: 1),
         ),
       ),
-      // Consumer rebuilds CartScreen whenever cart state changes
+      
       body: Consumer<CartProvider>(
         builder: (context, cart, child) {
           if (cart.cartItems.isEmpty) {

@@ -34,7 +34,7 @@ class HomeScreen extends StatelessWidget {
               );
             },
           ),
-          // Cart icon with badge — Consumer is inside CartBadge widget
+         
           const CartBadge(),
           const SizedBox(width: 8),
         ],
@@ -46,7 +46,7 @@ class HomeScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          // Categories button
+          
           GestureDetector(
             onTap: () {
               Navigator.push(
@@ -98,7 +98,7 @@ class HomeScreen extends StatelessWidget {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Category header
+                
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -118,7 +118,7 @@ class HomeScreen extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 12),
-                // Products grid for this category
+                
                 GridView.builder(
                   shrinkWrap: true,
                   physics: const NeverScrollableScrollPhysics(),

@@ -27,7 +27,7 @@ class FavoritesScreen extends StatelessWidget {
           child: Container(color: Colors.grey.shade200, height: 1),
         ),
       ),
-      // Consumer rebuilds FavoritesScreen whenever favorites state changes
+      
       body: Consumer<FavoritesProvider>(
         builder: (context, favorites, child) {
           if (favorites.favorites.isEmpty) {
@@ -103,7 +103,7 @@ class FavoritesScreen extends StatelessWidget {
                     trailing: IconButton(
                       icon: const Icon(Icons.favorite, color: Color(0xFFFF6584)),
                       onPressed: () {
-                        // Remove from favorites — notifyListeners() auto-updates UI
+                       
                         favorites.removeFromFavorites(product);
                       },
                     ),

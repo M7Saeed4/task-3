@@ -30,7 +30,7 @@ class CategoryProductsScreen extends StatelessWidget {
         ),
         iconTheme: const IconThemeData(color: Color(0xFF1D1D1F)),
         actions: const [
-          CartBadge(), // Cart badge updates automatically via Consumer
+          CartBadge(), 
           SizedBox(width: 8),
         ],
         bottom: PreferredSize(

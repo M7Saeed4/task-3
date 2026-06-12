@@ -13,13 +13,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // MultiProvider registers multiple providers at the top of the widget tree
-    // so any widget below can access CartProvider or FavoritesProvider
     return MultiProvider(
       providers: [
-        // CartProvider — manages cart state using ChangeNotifier
         ChangeNotifierProvider(create: (_) => CartProvider()),
-        // FavoritesProvider — manages favorites state using ChangeNotifier
         ChangeNotifierProvider(create: (_) => FavoritesProvider()),
       ],
       child: MaterialApp(
