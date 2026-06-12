@@ -1,26 +1,32 @@
-# Task 2 - Passing and Returning Data
+# Task 3 - State Management with Provider
 
-A Flutter application demonstrating how to pass data to a new screen and return data back using Navigator.
+A Flutter e-commerce application demonstrating state management using Provider and ChangeNotifier.
 
 ## Screens
 
-### Products List
-![Products Screen](screenshots/Products.png)
+### Electronics
+![Electronics](screenshots/Electronics.png)
 
-### iPhone 15 Pro Details
-![iPhone Details](screenshots/IPhone%20Detiles.png)
+### Clothing
+![Clothing](screenshots/Clothing.png)
 
-### MacBook Pro Details
-![MacBook Details](screenshots/Macbock%20Detiles.png)
+### Books
+![Books](screenshots/Books.png)
 
-### AirPods Pro Details
-![AirPods Details](screenshots/AirPods%20Detiles.png)
+### Home
+![Home](screenshots/Home.png)
 
-## Navigation
-- `Navigator.push` navigates to DetailScreen and passes product data
-- `Navigator.pop` returns to ProductListScreen with a confirmation message
-<<<<<<< HEAD
-- Result is displayed in a **SnackBar**
-=======
-- Result is displayed in a **SnackBar**
->>>>>>> fab734254ac5ddfa741ccffd285d14ff284ba8d9
+### My Favorites
+![Favorites](screenshots/My%20Favoraites.png)
+
+### My Cart
+![Cart](screenshots/My%20Cart.png)
+
+### Categories
+![Categories](screenshots/Categories.png)
+
+## State Management
+- `ChangeNotifier` manages cart and favorites state
+- `Provider` makes state accessible across all screens
+- `Consumer` rebuilds only the widgets that need updating
+- Cart counter badge updates automatically when items are added
