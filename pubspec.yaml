@@ -1,14 +1,17 @@
-name: task2
-description: A simple Flutter app demonstrating basic stack navigation.
+name: task3
+description: E-Commerce app using Provider and ChangeNotifier for state management.
+
 publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.4.0
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
+  provider: ^6.1.2
 
 dev_dependencies:
   flutter_test:
